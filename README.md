@@ -16,7 +16,8 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/85a2bb05-ff90-4a3d-9236-21e553bdd862" />
+
 ________________________________________
 # Procedure
 # Part 1: Verify the Default Router Configuration
@@ -79,12 +80,10 @@ ________________________________________
 •	To save configuration: copy running-config startup-config, wr, copy startup-config flash<br>
 ________________________________________
 # Output (Attach Screenshots)
-•	Console connection to router<br>
-•	Running configuration before and after<br>
-•	MOTD banner display<br>
-•	Password prompts<br>
-•	Saved configuration in NVRAM and flash<br>
-________________________________________
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/a8dad536-f75f-49a9-8464-60bd8afe9b63" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/6da52dfe-0cf7-4217-b7f9-94dd12fd0b36" />
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/d1a6684f-4652-4d50-9c2f-8019c9bdccf0" />
+
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
 
